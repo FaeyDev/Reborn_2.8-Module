@@ -1,0 +1,22 @@
+ro.miui.product.home=com.miui.home
+debug.sf.latch_unsignaled=0
+
+# This file will be read by resetprop
+# Example: Change dpi
+# ro.sf.lcd_density=320
+
+ro.com.google.ime.corner_key_r=32
+ro.com.google.ime.kb_pad_port_b=1
+ro.com.google.ime.kb_pad_port_l=3
+ro.com.google.ime.kb_pad_port_r=3
+
+ro.com.google.ime.themes_dir=/system/etc/gboard_theme
+
+# RootBeer, Microsoft
+ro.build.tags=release-keys
+
+# SafetyNet
+ro.boot.flash.locked=1
+ro.boot.verifiedbootstate=green
+ro.boot.veritymode=enforcing
+ro.boot.vbmeta.device_state=locked
